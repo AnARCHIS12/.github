@@ -615,7 +615,10 @@ GITLIBERTY
 <div align="center">
 
 <a href="https://github.com/AnARCHIS12">
-<img src="https://streak-stats.demolab.com?user=AnARCHIS12&theme=dark&background=0a0a0c&border=8B0000&ring=C00000&fire=FF3030&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=AAAAAA" width="68%" alt="GitHub streak"/>
+<img src="https://github-readme-stats-fast.vercel.app/api?username=AnARCHIS12&show_icons=true&include_all_commits=true&count_private=true&bg_color=0a0a0c&border_color=8B0000&title_color=FF3030&icon_color=C00000&text_color=E4E2E2" height="180" alt="AnARCHIS12 GitHub Stats"/>
+</a>
+<a href="https://github.com/AnARCHIS12">
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=AnARCHIS12&layout=compact&bg_color=0a0a0c&border_color=8B0000&title_color=FF3030&text_color=E4E2E2" height="180" alt="Top Languages"/>
 </a>
 
 </div>
