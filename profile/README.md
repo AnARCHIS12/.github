@@ -49,7 +49,7 @@
 
 Développeur et administrateur systèmes & réseaux, engagé dans la promotion du **logiciel libre**, de l'**auto-hébergement** et de l'**émancipation numérique collective**.
 
-Je conçois des écosystèmes logiciels complets, du durcissement de serveurs Linux jusqu'aux applications mobiles, plateformes web modernes (Vue.js, Flutter), microservices performants (Go, Rust), réseaux maillés (LoRa / Meshtastic) et agents locaux :
+Je conçois des écosystèmes logiciels complets, du durcissement de serveurs Linux jusqu'aux applications mobiles, interfaces web modernes (Vue.js, Flutter), microservices performants (Go, Rust), réseaux maillés (LoRa / Meshtastic) et agents d'IA locaux :
 - **Autonomie technologique** : Refus des monopoles prédateurs et du capitalisme de surveillance.
 - **Vie privée absolue** : Zéro collecte de données personnelles, chiffrement de bout en bout et protocoles ouverts.
 - **Biens communs numériques** : Code source intégralement libre, accessible et auditable.
@@ -115,15 +115,15 @@ Infrastructures de communication radio maillées résilientes hors réseau Inter
 <br>
 <img src="https://raw.githubusercontent.com/AnARCHIS12/.github/main/assets/logos/safelink.svg" width="80" height="80" alt="Logo SafeLink"/>
 
-### CAP & Cybersécurité Défensive
-Outils éthiques de vérification et d'analyse de sécurité sans compromis sur la vie privée.
-- **CAP** : Captcha Autonome & Privé, léger et sans pistage commercial.
-- **SafeLink** : Analyse de sécurité d'URLs et protection contre le traçage.
-- **cKEKSAFE** : Analyse de vulnérabilités et vérification de conformité.
+### SafeLink & Cybersécurité Défensive
+Outils d'analyse de sécurité d'URLs et de protection stricte de la vie privée.
+- **SafeLink** : Analyse de liens, détection de menaces et neutralisation du pistage.
+- **cKEKSAFE** : Audit de vulnérabilités et vérification de conformité de sécurité.
+- **Protection des données** : Conçu pour les militantes, militants et collectifs autogérés.
 
 <br>
-<a href="https://github.com/AnARCHIS12/cap"><img src="https://img.shields.io/badge/GitHub-CAP-181717?style=flat-square&logo=github&logoColor=white" alt="CAP"/></a>
 <a href="https://github.com/AnARCHIS12/Safelink"><img src="https://img.shields.io/badge/GitHub-SafeLink-181717?style=flat-square&logo=github&logoColor=white" alt="SafeLink"/></a>
+<a href="https://github.com/AnARCHIS12/cKEKSAFE"><img src="https://img.shields.io/badge/GitHub-cKEKSAFE-181717?style=flat-square&logo=github&logoColor=white" alt="cKEKSAFE"/></a>
 
 </td>
 </tr>
