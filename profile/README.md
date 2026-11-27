@@ -1,24 +1,24 @@
 <div align="center">
 
 <a href="https://asr.revlibertaire.com/">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,45:8B0000,100:C00000&height=220&section=header&text=AnARCHIS12&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=COMMUNS%20NUM%C3%89RIQUES%20%E2%80%A2%20LOGICIELS%20LIBRES%20%E2%80%A2%20AUTONOMIE%20TECHNIQUE&descAlignY=60&descSize=15&animation=twinkling" width="100%" alt="AnARCHIS12 Header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,45:8B0000,100:C00000&height=220&section=header&text=AnARCHIS12&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=DIGITAL%20COMMONS%20%E2%80%A2%20LIBRE%20SOFTWARE%20%E2%80%A2%20TECHNICAL%20AUTONOMY&descAlignY=60&descSize=15&animation=twinkling" width="100%" alt="AnARCHIS12 Header"/>
 </a>
 
 <br>
 
 <a href="https://liberapay.com/ASR2026/">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=20&duration=2500&pause=800&color=C00000&center=true&vCenter=true&width=900&lines=ARCHITECTE+SYSTEMES+%26+RESEAUX+LIBRES;DEVELOPPEUR+D%27APPLICATIONS+AUTONOMES;DEFENSEUR+DES+COMMUNS+NUMERIQUES+%26+DE+LA+VIE+PRIVEE;CONSTRUCTEUR+D%27INFRASTRUCTURES+AUTO-HEBERGEES" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=20&duration=2500&pause=800&color=C00000&center=true&vCenter=true&width=900&lines=SYSTEMS+%26+NETWORK+ARCHITECT;AUTONOMOUS+APPLICATION+BUILDER;DIGITAL+COMMONS+%26+PRIVACY+DEFENDER;SELF-HOSTED+INFRASTRUCTURE+ENGINEER" alt="Typing animation"/>
 </a>
 
 <br>
 
 <p align="center">
   <a href="https://liberapay.com/ASR2026/">
-    <img src="https://img.shields.io/badge/Liberapay-Soutenir_ASR2026-f6c915?style=for-the-badge&logo=liberapay&logoColor=black" alt="Soutenir sur Liberapay"/>
+    <img src="https://img.shields.io/badge/Liberapay-Support_ASR2026-f6c915?style=for-the-badge&logo=liberapay&logoColor=black" alt="Support on Liberapay"/>
   </a>
-  <img src="https://img.shields.io/badge/STATUT-OPERATIONNEL-10b981?style=for-the-badge&logo=shield&logoColor=white" alt="Statut opérationnel"/>
-  <img src="https://img.shields.io/badge/LICENCE-100%25_LIBRE-b30000?style=for-the-badge&logo=gnu&logoColor=white" alt="100% Libre"/>
-  <img src="https://img.shields.io/badge/VIE_PRIVEE-ZERO_TRACKER-050505?style=for-the-badge&logo=torproject&logoColor=white" alt="Zéro tracker"/>
+  <img src="https://img.shields.io/badge/STATUS-OPERATIONAL-10b981?style=for-the-badge&logo=shield&logoColor=white" alt="Operational status"/>
+  <img src="https://img.shields.io/badge/LICENSE-100%25_LIBRE-b30000?style=for-the-badge&logo=gnu&logoColor=white" alt="100% Libre"/>
+  <img src="https://img.shields.io/badge/PRIVACY-ZERO_TRACKERS-050505?style=for-the-badge&logo=torproject&logoColor=white" alt="Zero trackers"/>
 </p>
 
 </div>
@@ -30,14 +30,14 @@
 ```text
 ┌──────────────────────────────────────────────────────────────────────────────────────────┐
 │ $ whoami                                                                                 │
-│ ► AnARCHIS12 [Administrateur Systèmes & Réseaux • Développeur Logiciels Libres]          │
+│ ► AnARCHIS12 [Systems & Network Architect • Libre Software Builder]                      │
 │                                                                                          │
 │ $ systemctl status digital-autonomy.service                                              │
-│ ● digital-autonomy.service - Infrastructure Numérique Autogérée                          │
-│   État : Opérationnel • Zéro surveillance • Code ouvert • Protocoles décentralisés       │
+│ ● digital-autonomy.service - Self-Managed Digital Infrastructure                         │
+│   Status: Operational • Zero surveillance • Open source • Decentralized protocols        │
 │                                                                                          │
-│ $ echo $OBJECTIF                                                                         │
-│ "Construire des outils libres et décentralisés pour l'autonomie et l'émancipation."      │
+│ $ echo $MISSION                                                                          │
+│ "Building libre, decentralized tools for collective autonomy and emancipation."          │
 └──────────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -45,51 +45,51 @@
 
 ---
 
-## `01 / VISION & ENGAGEMENT`
+## `01 / VISION & PRINCIPLES`
 
-Développeur et administrateur systèmes & réseaux, engagé dans la promotion du **logiciel libre**, de l'**auto-hébergement** et de l'**émancipation numérique collective**.
+Systems & network engineer and developer dedicated to **libre software**, **self-hosting**, and **collective digital emancipation**.
 
-Je conçois des écosystèmes logiciels complets, du durcissement de serveurs Linux jusqu'aux applications mobiles, interfaces web modernes (Vue.js, Flutter), microservices performants (Go, Rust), réseaux maillés (LoRa / Meshtastic) et agents d'IA locaux :
-- **Autonomie technologique** : Refus des monopoles prédateurs et du capitalisme de surveillance.
-- **Vie privée absolue** : Zéro collecte de données personnelles, chiffrement de bout en bout et protocoles ouverts.
-- **Biens communs numériques** : Code source intégralement libre, accessible et auditable.
+I design resilient software ecosystems, from hardened Linux server infrastructures to cross-platform mobile apps (Flutter), modern web interfaces (Vue.js), high-performance services (Go, Rust), mesh radio networks (LoRa / Meshtastic), and local AI agents:
+- **Technological Autonomy**: Rejection of predatory tech monopolies and surveillance capitalism.
+- **Absolute Privacy**: Zero personal data harvesting, end-to-end encryption, and open protocols.
+- **Digital Commons**: 100% libre codebases, transparent, auditable, and accessible to all.
 
 ---
 
-## `02 / PROJETS PHARES`
+## `02 / FEATURED PROJECTS`
 
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
 
 <br>
-<img src="https://raw.githubusercontent.com/AnARCHIS12/.github/main/assets/logos/militant.svg" width="80" height="80" alt="Logo Militant"/>
+<img src="https://raw.githubusercontent.com/AnARCHIS12/.github/main/assets/logos/militant.svg" width="80" height="80" alt="Militant Logo"/>
 
-### Écosystème Militant
-Outils numériques libres et décentralisés pour l'action militante et les collectifs.
-- **Militant Web & Mobile** : Réseau social libre, fédéré et respectueux de l'anonymat (Vue.js, Flutter).
-- **Militant Visio** : Visioconférence chiffrée, fluide et autogérée (LiveKit).
-- **Installateurs automatisés** : Déploiement simplifié pour serveurs dédiés.
+### Militant Ecosystem
+Libre and decentralized tools built for grassroots activism and community organizing.
+- **Militant Web & Mobile**: Federated, tracking-free social platform (Vue.js, Flutter).
+- **Militant Visio**: Encrypted, high-performance community video conferencing (LiveKit).
+- **Automated Installers**: Turnkey server deployment scripts for dedicated nodes.
 
 <br>
-<a href="https://codeberg.org/Militant"><img src="https://img.shields.io/badge/Codeberg-Dépôts-2185D0?style=flat-square&logo=codeberg&logoColor=white" alt="Codeberg"/></a>
-<a href="https://gitlab.com/militant1"><img src="https://img.shields.io/badge/GitLab-Dépôts-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab"/></a>
+<a href="https://codeberg.org/Militant"><img src="https://img.shields.io/badge/Codeberg-Repositories-2185D0?style=flat-square&logo=codeberg&logoColor=white" alt="Codeberg"/></a>
+<a href="https://gitlab.com/militant1"><img src="https://img.shields.io/badge/GitLab-Repositories-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab"/></a>
 
 </td>
 <td width="50%" align="center" valign="top">
 
 <br>
-<img src="https://raw.githubusercontent.com/AnARCHIS12/.github/main/assets/logos/anarcosyndicalismebook.svg" width="80" height="80" alt="Logo AnarcoSyndicalismeBook"/>
+<img src="https://raw.githubusercontent.com/AnARCHIS12/.github/main/assets/logos/anarcosyndicalismebook.svg" width="80" height="80" alt="AnarcoSyndicalismeBook Logo"/>
 
 ### AnarcoSyndicalismeBook & AnarBib
-Plateforme spécialisée pour bibliothèques numériques libres et autogérées.
-- **CMS Web** : Diffusion, catalogage et lecture d'ouvrages (textes, PDF, EPUB).
-- **Application Mobile** : Client Android Flutter connecté aux fonds AnarBib.
-- **Paquet YunoHost** : Intégration officielle pour auto-hébergement immédiat.
+Specialized digital library ecosystem for self-managed activist literature and cataloging.
+- **Web CMS**: Open-access distribution and reading of texts, PDFs, and EPUBs.
+- **Mobile Client**: Android Flutter app connected to AnarBib library networks.
+- **YunoHost Package**: Official package for one-click self-hosting.
 
 <br>
-<a href="https://codeberg.org/Anarcosyndicalismebook"><img src="https://img.shields.io/badge/Codeberg-Organisation-2185D0?style=flat-square&logo=codeberg&logoColor=white" alt="Codeberg"/></a>
-<a href="https://anarcosyndicalismebookcms.unionlibertaireanarchiste.org/"><img src="https://img.shields.io/badge/Site-Officiel-darkgreen?style=flat-square" alt="Site officiel"/></a>
+<a href="https://codeberg.org/Anarcosyndicalismebook"><img src="https://img.shields.io/badge/Codeberg-Organization-2185D0?style=flat-square&logo=codeberg&logoColor=white" alt="Codeberg"/></a>
+<a href="https://anarcosyndicalismebookcms.unionlibertaireanarchiste.org/"><img src="https://img.shields.io/badge/Official-Website-darkgreen?style=flat-square" alt="Official Website"/></a>
 
 </td>
 </tr>
@@ -97,29 +97,29 @@ Plateforme spécialisée pour bibliothèques numériques libres et autogérées.
 <td width="50%" align="center" valign="top">
 
 <br>
-<img src="https://raw.githubusercontent.com/AnARCHIS12/.github/main/assets/logos/meshtastic.svg" width="80" height="80" alt="Logo Meshtastic"/>
+<img src="https://raw.githubusercontent.com/AnARCHIS12/.github/main/assets/logos/meshtastic.svg" width="80" height="80" alt="Meshtastic Logo"/>
 
-### Réseaux Libres & Meshtastic LoRa
-Infrastructures de communication radio maillées résilientes hors réseau Internet.
-- **Meshtastic Drivers** : Pilotes, scripts et intégrations pour nœuds radio ESP32.
-- **Réseau maillé décentralisé** : Transmission de messages chiffrés sans dépendance aux opérateurs.
-- **Autonomie de communication** : Outils pour terrains d'intervention et secours.
+### Decentralized Mesh & LoRa
+Resilient off-grid radio mesh communication networks operating without Internet reliance.
+- **Meshtastic Drivers**: Drivers, firmware tools, and integrations for ESP32 radio nodes.
+- **Decentralized Radio Mesh**: Encrypted packet transport independent of telecoms.
+- **Emergency & Field Operations**: Tactical communication autonomy for community networks.
 
 <br>
-<a href="https://github.com/AnARCHIS12/meshtastic-drivers"><img src="https://img.shields.io/badge/GitHub-Dépôt-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://github.com/AnARCHIS12/meshtastic-drivers"><img src="https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
 <img src="https://img.shields.io/badge/LoRa-Mesh_Radio-0ea5e9?style=flat-square" alt="LoRa"/>
 
 </td>
 <td width="50%" align="center" valign="top">
 
 <br>
-<img src="https://raw.githubusercontent.com/AnARCHIS12/.github/main/assets/logos/safelink.svg" width="80" height="80" alt="Logo SafeLink"/>
+<img src="https://raw.githubusercontent.com/AnARCHIS12/.github/main/assets/logos/safelink.svg" width="80" height="80" alt="SafeLink Logo"/>
 
-### SafeLink & Cybersécurité Défensive
-Outils d'analyse de sécurité d'URLs et de protection stricte de la vie privée.
-- **SafeLink** : Analyse de liens, détection de menaces et neutralisation du pistage.
-- **cKEKSAFE** : Audit de vulnérabilités et vérification de conformité de sécurité.
-- **Protection des données** : Conçu pour les militantes, militants et collectifs autogérés.
+### SafeLink & Defensive Security
+URL security inspection and defensive privacy tooling designed for activists.
+- **SafeLink**: URL threat analysis, redirection verification, and tracker stripping.
+- **cKEKSAFE**: Automated security scanning and compliance auditing utility.
+- **Privacy Defense**: Built to protect activists and independent collectives from tracking.
 
 <br>
 <a href="https://github.com/AnARCHIS12/Safelink"><img src="https://img.shields.io/badge/GitHub-SafeLink-181717?style=flat-square&logo=github&logoColor=white" alt="SafeLink"/></a>
@@ -131,13 +131,13 @@ Outils d'analyse de sécurité d'URLs et de protection stricte de la vie privée
 <td width="50%" align="center" valign="top">
 
 <br>
-<img src="https://raw.githubusercontent.com/AnARCHIS12/.github/main/assets/logos/homelab.png" width="80" height="80" alt="Logo Homelab"/>
+<img src="https://raw.githubusercontent.com/AnARCHIS12/.github/main/assets/logos/homelab.png" width="80" height="80" alt="Homelab Logo"/>
 
-### Homelab & Auto-Hébergement
-Infrastructure serveurs durcie, orchestration de conteneurs et sauvegardes.
-- **Homelab Android & Web** : Tableaux de bord de contrôle de services auto-hébergés.
-- **Sauvegardes Restic** : Stratégie de rétention et snapshots chiffrés automatisés.
-- **Sécurisation de bordure** : Pare-feu UFW, Fail2ban, CrowdSec et isolation réseau.
+### Homelab & Self-Hosting
+Hardened server management, container orchestration, and automated encrypted backups.
+- **Homelab Android & Web**: Dashboards and management apps for self-hosted nodes.
+- **Restic Backup Automation**: Automated encrypted snapshots and retention pipelines.
+- **Perimeter Hardening**: UFW, Fail2ban, CrowdSec, and isolated container networking.
 
 <br>
 <a href="https://github.com/AnARCHIS12/homelab"><img src="https://img.shields.io/badge/GitHub-Homelab-181717?style=flat-square&logo=github&logoColor=white" alt="Homelab"/></a>
@@ -146,13 +146,13 @@ Infrastructure serveurs durcie, orchestration de conteneurs et sauvegardes.
 <td width="50%" align="center" valign="top">
 
 <br>
-<img src="https://raw.githubusercontent.com/AnARCHIS12/.github/main/assets/logos/opencode.svg" width="80" height="80" alt="Logo OpenCode"/>
+<img src="https://raw.githubusercontent.com/AnARCHIS12/.github/main/assets/logos/opencode.svg" width="80" height="80" alt="OpenCode Logo"/>
 
-### IA Locale & Environnements de Code
-Déploiement d'agents autonomes et de modèles d'intelligence artificielle en local.
-- **OpenCode Ollama** : Installateur et orchestrateur de modèles d'IA sur serveurs privés.
-- **Codestral-Agent** : Assistant autonome d'analyse et de développement de code.
-- **Confidentialité absolue** : Exécution intégrale en local sans envoi de données vers le cloud.
+### Local AI & Development Agents
+Self-hosted AI models and autonomous development workflows running on private infrastructure.
+- **OpenCode Ollama**: Orchestration and management for local LLM inference nodes.
+- **Codestral-Agent**: Autonomous code inspection and assistant tools.
+- **Strict Data Privacy**: Full on-premise execution with zero cloud telemetry.
 
 <br>
 <a href="https://github.com/AnARCHIS12/Codestral-Agent"><img src="https://img.shields.io/badge/GitHub-Codestral-181717?style=flat-square&logo=github&logoColor=white" alt="Codestral"/></a>
@@ -163,11 +163,11 @@ Déploiement d'agents autonomes et de modèles d'intelligence artificielle en lo
 
 ---
 
-## `03 / COMPÉTENCES & STACK TECHNIQUE`
+## `03 / SKILLS & TECH STACK`
 
 <div align="center">
 
-### Langages & Frameworks Applicatifs
+### Application Development
 <p align="center">
   <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js"/>
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go"/>
@@ -181,7 +181,7 @@ Déploiement d'agents autonomes et de modèles d'intelligence artificielle en lo
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
 </p>
 
-### Systèmes, Conteneurs & Réseaux
+### Systems, Containers & Networks
 <p align="center">
   <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian"/>
   <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
@@ -192,7 +192,7 @@ Déploiement d'agents autonomes et de modèles d'intelligence artificielle en lo
   <img src="https://img.shields.io/badge/Meshtastic-2C3E50?style=for-the-badge&logo=antdesign&logoColor=white" alt="Meshtastic"/>
 </p>
 
-### Données, Protocoles & Sécurité
+### Databases, Protocols & Security
 <p align="center">
   <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
@@ -205,36 +205,36 @@ Déploiement d'agents autonomes et de modèles d'intelligence artificielle en lo
 
 ---
 
-## `04 / PRÉSENCE MULTI-FORGES`
+## `04 / MULTI-FORGE PRESENCE`
 
-Dans un souci de décentralisation et de résilience, mes projets sont distribués sur plusieurs forges ouvertes :
+To ensure decentralization, open access, and resilience, my codebases are actively maintained across multiple open forges:
 
 <div align="center">
 
-| Forge | Profil / Organisation | Description |
+| Forge | Profile / Organization | Focus |
 |---|---|---|
-| **Codeberg** | [ASR2026](https://codeberg.org/ASR2026) • [Militant](https://codeberg.org/Militant) • [Anarcosyndicalismebook](https://codeberg.org/Anarcosyndicalismebook) | Forge libre européenne basée sur Forgejo |
-| **GitLab** | [anarchymedialibertaire](https://gitlab.com/anarchymedialibertaire) • [militant1](https://gitlab.com/militant1) | Dépôts et intégrations continues |
-| **GitHub** | [AnARCHIS12](https://github.com/AnARCHIS12) | Vitrine open-source et contributions communautaires |
-| **Portfolio** | [asr.revlibertaire.com](https://asr.revlibertaire.com/) | Site personnel et documentation technique |
+| **Codeberg** | [ASR2026](https://codeberg.org/ASR2026) • [Militant](https://codeberg.org/Militant) • [Anarcosyndicalismebook](https://codeberg.org/Anarcosyndicalismebook) | European libre forge powered by Forgejo |
+| **GitLab** | [anarchymedialibertaire](https://gitlab.com/anarchymedialibertaire) • [militant1](https://gitlab.com/militant1) | Project repositories and CI/CD pipelines |
+| **GitHub** | [AnARCHIS12](https://github.com/AnARCHIS12) | Open-source showcase and community contributions |
+| **Portfolio** | [asr.revlibertaire.com](https://asr.revlibertaire.com/) | Personal portal and technical documentation |
 
 </div>
 
 ---
 
-## `05 / SOUTENIR LE TRAVAIL & L'INFRASTRUCTURE`
+## `05 / SUPPORT THE WORK & INFRASTRUCTURE`
 
 <div align="center">
 
 <a href="https://liberapay.com/ASR2026/">
-  <img src="https://img.shields.io/badge/Liberapay-Faire_un_don_%C3%A0_ASR2026-f6c915?style=for-the-badge&logo=liberapay&logoColor=black" alt="Soutenir ASR2026 sur Liberapay"/>
+  <img src="https://img.shields.io/badge/Liberapay-Support_ASR2026-f6c915?style=for-the-badge&logo=liberapay&logoColor=black" alt="Support ASR2026 on Liberapay"/>
 </a>
 
 <br><br>
 
-L'ensemble de mes développements, la maintenance des serveurs et l'hébergement des services sont réalisés de façon indépendante et bénévole. Les dons permettent de financer les serveurs, les noms de domaine et le matériel réseau sans dépendre d'acteurs commerciaux.
+All development, server maintenance, and hosting infrastructure are carried out independently and on a voluntary basis. Community donations directly fund server rentals, domain names, and hardware without relying on corporate or state subsidies.
 
-› **Lien direct** : [liberapay.com/ASR2026](https://liberapay.com/ASR2026/)
+› **Direct Link**: [liberapay.com/ASR2026](https://liberapay.com/ASR2026/)
 
 </div>
 
