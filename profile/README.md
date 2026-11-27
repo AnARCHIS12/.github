@@ -36,7 +36,7 @@
 │ ● digital-autonomy.service - Self-Managed Digital Infrastructure                         │
 │   Status: Operational • Zero surveillance • Open source • Decentralized protocols        │
 │                                                                                          │
-│ $ echo $MISSION                                                                          │
+│ $ echo                                                                           │
 │ "Building libre, decentralized tools for collective autonomy and emancipation."          │
 └──────────────────────────────────────────────────────────────────────────────────────────┘
 ```
