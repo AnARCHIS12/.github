@@ -49,7 +49,7 @@
 
 Développeur et administrateur systèmes & réseaux, engagé dans la promotion du **logiciel libre**, de l'**auto-hébergement** et de l'**émancipation numérique collective**.
 
-Je conçois des écosystèmes logiciels complets, du durcissement de serveurs Linux jusqu'aux applications mobiles multiplateformes, outils réseau maillés (LoRa / Meshtastic) et agents d'IA locaux :
+Je conçois des écosystèmes logiciels complets, du durcissement de serveurs Linux jusqu'aux applications mobiles, plateformes web modernes (Vue.js, Flutter), microservices performants (Go, Rust), réseaux maillés (LoRa / Meshtastic) et agents locaux :
 - **Autonomie technologique** : Refus des monopoles prédateurs et du capitalisme de surveillance.
 - **Vie privée absolue** : Zéro collecte de données personnelles, chiffrement de bout en bout et protocoles ouverts.
 - **Biens communs numériques** : Code source intégralement libre, accessible et auditable.
@@ -60,18 +60,26 @@ Je conçois des écosystèmes logiciels complets, du durcissement de serveurs Li
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" align="center" valign="top">
+
+<br>
+<img src="https://raw.githubusercontent.com/AnARCHIS12/.github/main/assets/logos/militant.svg" width="80" height="80" alt="Logo Militant"/>
 
 ### Écosystème Militant
 Outils numériques libres et décentralisés pour l'action militante et les collectifs.
-- **Militant Web / Mobile** : Réseau social libre, fédéré et respectueux de l'anonymat.
+- **Militant Web & Mobile** : Réseau social libre, fédéré et respectueux de l'anonymat (Vue.js, Flutter).
 - **Militant Visio** : Visioconférence chiffrée, fluide et autogérée (LiveKit).
 - **Installateurs automatisés** : Déploiement simplifié pour serveurs dédiés.
 
-› **Forges** : [Codeberg](https://codeberg.org/Militant) • [GitLab](https://gitlab.com/militant1)
+<br>
+<a href="https://codeberg.org/Militant"><img src="https://img.shields.io/badge/Codeberg-Dépôts-2185D0?style=flat-square&logo=codeberg&logoColor=white" alt="Codeberg"/></a>
+<a href="https://gitlab.com/militant1"><img src="https://img.shields.io/badge/GitLab-Dépôts-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab"/></a>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" align="center" valign="top">
+
+<br>
+<img src="https://raw.githubusercontent.com/AnARCHIS12/.github/main/assets/logos/anarcosyndicalismebook.svg" width="80" height="80" alt="Logo AnarcoSyndicalismeBook"/>
 
 ### AnarcoSyndicalismeBook & AnarBib
 Plateforme spécialisée pour bibliothèques numériques libres et autogérées.
@@ -79,31 +87,75 @@ Plateforme spécialisée pour bibliothèques numériques libres et autogérées.
 - **Application Mobile** : Client Android Flutter connecté aux fonds AnarBib.
 - **Paquet YunoHost** : Intégration officielle pour auto-hébergement immédiat.
 
-› **Forges** : [Codeberg](https://codeberg.org/Anarcosyndicalismebook) • [Site officiel](https://anarcosyndicalismebookcms.unionlibertaireanarchiste.org/)
+<br>
+<a href="https://codeberg.org/Anarcosyndicalismebook"><img src="https://img.shields.io/badge/Codeberg-Organisation-2185D0?style=flat-square&logo=codeberg&logoColor=white" alt="Codeberg"/></a>
+<a href="https://anarcosyndicalismebookcms.unionlibertaireanarchiste.org/"><img src="https://img.shields.io/badge/Site-Officiel-darkgreen?style=flat-square" alt="Site officiel"/></a>
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" align="center" valign="top">
 
-### CAP (Captcha Autonome & Privé)
-Alternative libre et éthique aux systèmes de vérification propriétaires.
-- **Zéro pistage** : Respect total de la vie privée et absence d'échange de données tierces.
-- **Léger & résilient** : Intégration simple en PHP / JS sans dépendance externe.
-- **Protection antispam** : Conçu pour les formulaires publics et plateformes militantes.
+<br>
+<img src="https://raw.githubusercontent.com/AnARCHIS12/.github/main/assets/logos/meshtastic.svg" width="80" height="80" alt="Logo Meshtastic"/>
 
-› **Dépôt** : [AnARCHIS12/cap](https://github.com/AnARCHIS12/cap)
+### Réseaux Libres & Meshtastic LoRa
+Infrastructures de communication radio maillées résilientes hors réseau Internet.
+- **Meshtastic Drivers** : Pilotes, scripts et intégrations pour nœuds radio ESP32.
+- **Réseau maillé décentralisé** : Transmission de messages chiffrés sans dépendance aux opérateurs.
+- **Autonomie de communication** : Outils pour terrains d'intervention et secours.
+
+<br>
+<a href="https://github.com/AnARCHIS12/meshtastic-drivers"><img src="https://img.shields.io/badge/GitHub-Dépôt-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+<img src="https://img.shields.io/badge/LoRa-Mesh_Radio-0ea5e9?style=flat-square" alt="LoRa"/>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" align="center" valign="top">
 
-### Infrastructure & Réseaux Autonomes
-Solutions de résilience réseau et gestion d'infrastructure durcie.
-- **Meshtastic Drivers & LoRa** : Communication radio maillée hors réseau Internet.
-- **Homelab & Restic** : Sauvegardes chiffrées automatisées et monitoring de services.
-- **IA Locale** : Déploiement d'agents de code autonomes (Ollama, Codestral).
+<br>
+<img src="https://raw.githubusercontent.com/AnARCHIS12/.github/main/assets/logos/safelink.svg" width="80" height="80" alt="Logo SafeLink"/>
 
-› **Dépôts** : [AnARCHIS12/homelab](https://github.com/AnARCHIS12/homelab) • [meshtastic-drivers](https://github.com/AnARCHIS12/meshtastic-drivers)
+### CAP & Cybersécurité Défensive
+Outils éthiques de vérification et d'analyse de sécurité sans compromis sur la vie privée.
+- **CAP** : Captcha Autonome & Privé, léger et sans pistage commercial.
+- **SafeLink** : Analyse de sécurité d'URLs et protection contre le traçage.
+- **cKEKSAFE** : Analyse de vulnérabilités et vérification de conformité.
+
+<br>
+<a href="https://github.com/AnARCHIS12/cap"><img src="https://img.shields.io/badge/GitHub-CAP-181717?style=flat-square&logo=github&logoColor=white" alt="CAP"/></a>
+<a href="https://github.com/AnARCHIS12/Safelink"><img src="https://img.shields.io/badge/GitHub-SafeLink-181717?style=flat-square&logo=github&logoColor=white" alt="SafeLink"/></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+
+<br>
+<img src="https://raw.githubusercontent.com/AnARCHIS12/.github/main/assets/logos/homelab.png" width="80" height="80" alt="Logo Homelab"/>
+
+### Homelab & Auto-Hébergement
+Infrastructure serveurs durcie, orchestration de conteneurs et sauvegardes.
+- **Homelab Android & Web** : Tableaux de bord de contrôle de services auto-hébergés.
+- **Sauvegardes Restic** : Stratégie de rétention et snapshots chiffrés automatisés.
+- **Sécurisation de bordure** : Pare-feu UFW, Fail2ban, CrowdSec et isolation réseau.
+
+<br>
+<a href="https://github.com/AnARCHIS12/homelab"><img src="https://img.shields.io/badge/GitHub-Homelab-181717?style=flat-square&logo=github&logoColor=white" alt="Homelab"/></a>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<br>
+<img src="https://raw.githubusercontent.com/AnARCHIS12/.github/main/assets/logos/opencode.svg" width="80" height="80" alt="Logo OpenCode"/>
+
+### IA Locale & Environnements de Code
+Déploiement d'agents autonomes et de modèles d'intelligence artificielle en local.
+- **OpenCode Ollama** : Installateur et orchestrateur de modèles d'IA sur serveurs privés.
+- **Codestral-Agent** : Assistant autonome d'analyse et de développement de code.
+- **Confidentialité absolue** : Exécution intégrale en local sans envoi de données vers le cloud.
+
+<br>
+<a href="https://github.com/AnARCHIS12/Codestral-Agent"><img src="https://img.shields.io/badge/GitHub-Codestral-181717?style=flat-square&logo=github&logoColor=white" alt="Codestral"/></a>
 
 </td>
 </tr>
@@ -115,14 +167,17 @@ Solutions de résilience réseau et gestion d'infrastructure durcie.
 
 <div align="center">
 
-### Développement Applicatif
+### Langages & Frameworks Applicatifs
 <p align="center">
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js"/>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go"/>
+  <img src="https://img.shields.io/badge/Rust-DEA584?style=for-the-badge&logo=rust&logoColor=black" alt="Rust"/>
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
   <img src="https://img.shields.io/badge/PHP_8-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
 </p>
 
@@ -134,9 +189,10 @@ Solutions de résilience réseau et gestion d'infrastructure durcie.
   <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx"/>
   <img src="https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white" alt="WireGuard"/>
   <img src="https://img.shields.io/badge/YunoHost-000000?style=for-the-badge&logo=yunohost&logoColor=white" alt="YunoHost"/>
+  <img src="https://img.shields.io/badge/Meshtastic-2C3E50?style=for-the-badge&logo=antdesign&logoColor=white" alt="Meshtastic"/>
 </p>
 
-### Données & Sécurité
+### Données, Protocoles & Sécurité
 <p align="center">
   <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
